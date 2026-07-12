@@ -1,0 +1,27 @@
+# Screenshot output
+out/
+shots/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Keep example/doc images if you add any under docs/
+!docs/**/*.png
+!docs/**/*.jpg
+
+# Local agent / tooling state (not part of the tool)
+.claude/
+.impeccable/
+.omc/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node (htmlshot installs into ~/.htmlshot, but just in case)
+node_modules/
+npm-debug.log*
